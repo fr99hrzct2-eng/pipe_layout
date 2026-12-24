@@ -1,4 +1,4 @@
-const nameCache='pipe-'+self.registration.scope+'-v4'
+const nameCache='pipe-'+self.registration.scope+'-v5'
 self.oninstall=e=>e.waitUntil(caches.open(nameCache).then(c=>c.addAll(['./','./index.html','./math.js','./app.js','./print.js','./manifest.webmanifest','./180.png','./192.png','./512.png'])).then(()=>self.skipWaiting()))
 self.onactivate=e=>e.waitUntil(self.clients.claim())
 self.onfetch=e=>{
